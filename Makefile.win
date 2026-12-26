@@ -1,0 +1,64 @@
+# Project: C6Dorm
+# Makefile created by Embarcadero Dev-C++ 6.3
+
+CPP      = g++.exe -D__DEBUG__
+CC       = gcc.exe -D__DEBUG__
+WINDRES  = windres.exe
+OBJ      = C6Dorm/auth.o C6Dorm/fileio.o C6Dorm/main.o C6Dorm/util.o C6Dorm/member.o C6Dorm/price.o C6Dorm/reading.o C6Dorm/svc.o C6Dorm/bill.o C6Dorm/report.o C6Dorm/ui.o C6Dorm/qr.o C6Dorm/message.o
+LINKOBJ  = C6Dorm/auth.o C6Dorm/fileio.o C6Dorm/main.o C6Dorm/util.o C6Dorm/member.o C6Dorm/price.o C6Dorm/reading.o C6Dorm/svc.o C6Dorm/bill.o C6Dorm/report.o C6Dorm/ui.o C6Dorm/qr.o C6Dorm/message.o
+LIBS     = -L"C:/Program Files (x86)/Embarcadero/Dev-Cpp/TDM-GCC-64/lib" -L"C:/Program Files (x86)/Embarcadero/Dev-Cpp/TDM-GCC-64/x86_64-w64-mingw32/lib" -static-libgcc -leasyx -lwinmm -mconsole -lcomctl32 -lgdi32
+INCS     = -I"C:/Program Files (x86)/Embarcadero/Dev-Cpp/TDM-GCC-64/include" -I"C:/Program Files (x86)/Embarcadero/Dev-Cpp/TDM-GCC-64/x86_64-w64-mingw32/include" -I"C:/Program Files (x86)/Embarcadero/Dev-Cpp/TDM-GCC-64/lib/gcc/x86_64-w64-mingw32/9.2.0/include"
+CXXINCS  = -I"C:/Program Files (x86)/Embarcadero/Dev-Cpp/TDM-GCC-64/include" -I"C:/Program Files (x86)/Embarcadero/Dev-Cpp/TDM-GCC-64/x86_64-w64-mingw32/include" -I"C:/Program Files (x86)/Embarcadero/Dev-Cpp/TDM-GCC-64/lib/gcc/x86_64-w64-mingw32/9.2.0/include" -I"C:/Program Files (x86)/Embarcadero/Dev-Cpp/TDM-GCC-64/lib/gcc/x86_64-w64-mingw32/9.2.0/include/c++"
+BIN      = C6Dorm/C6Dorm.exe
+CXXFLAGS = $(CXXINCS) 
+CFLAGS   = $(INCS) -std=c99 -g3 -O0
+DEL      = C:\Program Files (x86)\Embarcadero\Dev-Cpp\devcpp.exe INTERNAL_DEL
+
+.PHONY: all all-before all-after clean clean-custom
+
+all: all-before $(BIN) all-after
+
+clean: clean-custom
+	${DEL} $(OBJ) $(BIN)
+
+$(BIN): $(OBJ)
+	$(CC) $(LINKOBJ) -o $(BIN) $(LIBS)
+
+C6Dorm/auth.o: C6Dorm/auth.c
+	$(CC) -c C6Dorm/auth.c -o C6Dorm/auth.o $(CFLAGS)
+
+C6Dorm/fileio.o: C6Dorm/fileio.c
+	$(CC) -c C6Dorm/fileio.c -o C6Dorm/fileio.o $(CFLAGS)
+
+C6Dorm/main.o: C6Dorm/main.c
+	$(CC) -c C6Dorm/main.c -o C6Dorm/main.o $(CFLAGS)
+
+C6Dorm/util.o: C6Dorm/util.c
+	$(CC) -c C6Dorm/util.c -o C6Dorm/util.o $(CFLAGS)
+
+C6Dorm/member.o: C6Dorm/member.c
+	$(CC) -c C6Dorm/member.c -o C6Dorm/member.o $(CFLAGS)
+
+C6Dorm/price.o: C6Dorm/price.c
+	$(CC) -c C6Dorm/price.c -o C6Dorm/price.o $(CFLAGS)
+
+C6Dorm/reading.o: C6Dorm/reading.c
+	$(CC) -c C6Dorm/reading.c -o C6Dorm/reading.o $(CFLAGS)
+
+C6Dorm/svc.o: C6Dorm/svc.c
+	$(CC) -c C6Dorm/svc.c -o C6Dorm/svc.o $(CFLAGS)
+
+C6Dorm/bill.o: C6Dorm/bill.c
+	$(CC) -c C6Dorm/bill.c -o C6Dorm/bill.o $(CFLAGS)
+
+C6Dorm/report.o: C6Dorm/report.c
+	$(CC) -c C6Dorm/report.c -o C6Dorm/report.o $(CFLAGS)
+
+C6Dorm/ui.o: C6Dorm/ui.c
+	$(CC) -c C6Dorm/ui.c -o C6Dorm/ui.o $(CFLAGS)
+
+C6Dorm/qr.o: C6Dorm/qr.c
+	$(CC) -c C6Dorm/qr.c -o C6Dorm/qr.o $(CFLAGS)
+
+C6Dorm/message.o: C6Dorm/message.c
+	$(CC) -c C6Dorm/message.c -o C6Dorm/message.o $(CFLAGS)
